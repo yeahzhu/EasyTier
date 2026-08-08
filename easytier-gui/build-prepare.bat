@@ -95,8 +95,8 @@ if "%VC_LTL_OK%"=="0" (
     echo      ^(Win+R -^> sysdm.cpl -^> Advanced -^> Environment Variables^)
     echo.
     echo   OR set proxy if you have one:
-    echo        set HTTP_PROXY=http://127.0.0.1:7890
-    echo        set HTTPS_PROXY=http://127.0.0.1:7890
+    echo        set HTTP_PROXY=http://127.0.0.1:9898
+    echo        set HTTPS_PROXY=http://127.0.0.1:9898
     echo   Then let the build download automatically.
     echo.
     exit /b 1
@@ -196,6 +196,8 @@ if %errorlevel% neq 0 (
     echo ERROR: Tauri build failed.
     exit /b 1
 )
+
+echo copy /Y "D:\projects\yeahzhu\EasyTier\target\aarch64-linux-android\release\libapp_lib.so" "D:\projects\yeahzhu\EasyTier\easytier-gui\src-tauri\gen\android\app\src\main\jniLibs\arm64-v8a\libapp_lib.so"
 
 echo.
 echo ============================================
