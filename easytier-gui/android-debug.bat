@@ -14,3 +14,4 @@ call gradlew.bat assembleArm64Release -x rustBuildUniversalRelease -x rustBuildA
 
 cd /d d:\projects\yeahzhu\EasyTier\easytier-gui
 echo adb devices
+echo slbrowser://inspect/#devices
