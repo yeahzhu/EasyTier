@@ -191,6 +191,7 @@ REM Step 8: Build easytier-gui (Tauri)
 echo.
 echo [8/8] Building easytier-gui...
 cd /d "%PROJECT_ROOT%\easytier-gui"
+call pnpm tauri init --skip-targets-install
 call pnpm tauri build
 if %errorlevel% neq 0 (
     echo ERROR: Tauri build failed.

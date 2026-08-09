@@ -228,7 +228,9 @@ onMounted(async () => {
   })
 });
 
-useTray(true)
+if (type() !== 'android') {
+  useTray(true)
+}
 let toast = useToast();
 
 const remoteClient = computed(() => new GUIRemoteClient());
@@ -277,6 +279,7 @@ async function reconnectClient() {
 }
 
 onMounted(async () => {
+  if (type() === 'android') return
   window.setTimeout(async () => {
     await setTrayMenu([
       await MenuItemShow(t('tray.show')),

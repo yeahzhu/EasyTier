@@ -47,10 +47,6 @@ async function main() {
       options: {
         prefix: 'p',
         darkModeSelector: 'system',
-        cssLayer: {
-          name: 'primevue',
-          order: 'tailwind-base, primevue, tailwind-utilities',
-        },
       },
     },
   })

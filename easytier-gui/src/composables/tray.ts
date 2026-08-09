@@ -1,11 +1,11 @@
 import { Menu, MenuItem, PredefinedMenuItem } from '@tauri-apps/api/menu'
 import { TrayIcon } from '@tauri-apps/api/tray'
-import { getCurrentWindow } from '@tauri-apps/api/window'
 import pkg from '~/../package.json'
 
 const DEFAULT_TRAY_NAME = 'main'
 
 async function toggleVisibility() {
+  const { getCurrentWindow } = await import('@tauri-apps/api/window')
   if (await getCurrentWindow().isVisible()) {
     await getCurrentWindow().hide()
   }
