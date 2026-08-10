@@ -1,3 +1,5 @@
+@echo off
+
 set PATH=%PATH%;D:\softwares\protoc-35.1-win32\bin
 set VC_LTL=D:\softwares\protoc-35.1-win32\thunk\VC-LTL-Binary
 set YY_THUNKS=D:\softwares\protoc-35.1-win32\thunk\YY-Thunks-Objs
@@ -25,3 +27,4 @@ set "BINDGEN_EXTRA_CLANG_ARGS_aarch64_linux_android=--sysroot=D:/softwares/andro
 set "PATH=%PATH%;D:\softwares\android\sdk\cmdline-tools\latest\bin;D:\softwares\android\sdk\platform-tools"
 
 echo rustup target add aarch64-linux-android
+echo rustup target add x86_64-unknown-linux-musl

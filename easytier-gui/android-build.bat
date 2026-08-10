@@ -10,7 +10,7 @@ cd /d "%~dp0"
 
 ::: 1. load env
 echo [1/6] Loading environment...
-call env.bat
+call ..\build-env.bat
 if %errorlevel% neq 0 exit /b 1
 
 ::: 2. build frontend-lib first (easytier-gui consumes its dist)
